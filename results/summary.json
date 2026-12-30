@@ -1,0 +1,25 @@
+{
+  "years_of_demand": 6.0,
+  "folds": 12,
+  "forecasts": 365,
+  "interval": {
+    "coverage": 79.24,
+    "width": 1794.75,
+    "pinball": 178.64
+  },
+  "interval_before_adjustment": {
+    "coverage": 50.88,
+    "width": 969.43,
+    "pinball": 197.15
+  },
+  "LightGBM_MAPE_with_perfect_weather": 2.76,
+  "peaks": {
+    "days": 364,
+    "peak_hour_exact": 193,
+    "peak_hour_within_1h": 304,
+    "peak_size_MAPE": 3.48,
+    "monthly_peak_days": 25,
+    "monthly_peak_days_caught": 12,
+    "alerts_sent": 50
+  }
+}

@@ -1,0 +1,5 @@
+settings,MAPE,MAE,peak_hour_MAE
+small trees,3.19,544.31,759.03
+medium trees,3.14,534.09,721.61
+"medium trees, longer",3.12,531.99,707.72
+large trees,3.12,532.18,712.39

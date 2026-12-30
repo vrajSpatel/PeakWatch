@@ -1,0 +1,6 @@
+model,MAPE,MAE,peak_hour_MAE
+Seasonal naive,6.58,1119.32,1194.14
+Linear regression,4.15,697.91,771.55
+SARIMAX,4.47,755.93,841.15
+LightGBM,3.34,572.19,712.39
+LightGBM median,3.26,558.73,708.98

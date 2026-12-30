@@ -1,0 +1,6 @@
+days_type,days,MAPE,naive_MAPE
+Ordinary days,304.0,3.21,6.36
+Hot days (28 °C or more),20.0,5.16,11.14
+Cold days (-8 °C or less),29.0,2.23,5.06
+Holidays,14.0,4.12,9.82
+Clock change days,2.0,2.99,9.6

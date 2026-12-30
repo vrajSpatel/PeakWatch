@@ -1,0 +1,11 @@
+pandas>=2.2
+pyarrow
+scikit-learn>=1.5
+lightgbm>=4.5
+statsmodels>=0.14.4
+holidays
+requests
+matplotlib
+plotly>=6.0
+streamlit>=1.50
+pytest
